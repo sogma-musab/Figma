@@ -117,6 +117,13 @@ p.small-text {
     gap: 50px;
 }
 
+.about2 {
+    padding: 3px 7px;
+    color: #f8f8f8;
+    background-color: #ff6b00;
+    border-radius: 13px;
+}
+
 .about-text h2 {
     font-size: 32px;
     margin-bottom: 20px;
@@ -158,3 +165,4 @@ footer {
     background-color: #111;
     color: white;
 }
+
